@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "储备粮采购招投标商机雷达"
+display_name_en: "Reserve Grain Procurement Bidding Radar"
+short_description: "查储备粮轮入、补库与成品粮储备采购商机"
+description: "面向粮食贸易、收储与加工企业发现储备粮采购与轮入线索；覆盖中央与地方储备粮新增、补库、轮入采购，成品粮油、小包装食用油与应急储备采购，储备小麦稻谷玉米与食用植物油，含公开招标、邀请招标、竞争性谈判磋商、询价与竞价采购；默认查全国近30个自然日第1页，排除储备粮轮出销售与竞价销售、贸易粮商品粮销售、仓储设施与烘干检化验设备、代储保管与运输检验服务、食堂食材食品配送，分析默认近6个月有限样本。"
+default_prompt: "使用 $reserve-grain-procurement-radar 查询储备粮采购商机，并保留品种与等级、数量口径、交货库点与入库时限、采购方式、价格与结算条件、储备属性与阶段的核验状态。"
+examples_zh:
+  - "查全国近30天储备粮轮入与补库采购公告，先看第1页。"
+  - "查河南、山东、安徽地方储备粮新增采购和成品粮储备招标项目。"
+  - "分析近6个月储备小麦与稻谷采购，说明品种数量、采购方式和价格口径。"
+examples_en:
+  - "Find nationwide reserve grain rotation-in and replenishment procurement notices from the past 30 days, starting with page one."
+  - "Find local reserve grain acquisition and finished grain reserve tenders in Henan, Shandong and Anhui."
+  - "Analyze six months of reserve wheat and paddy procurement, stating varieties, volumes, procurement methods and pricing bases."
+interface:
+  display_name: "储备粮采购招投标商机雷达"
+  short_description: "查储备粮轮入、补库与成品粮储备采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $reserve-grain-procurement-radar 查询储备粮采购商机。"
